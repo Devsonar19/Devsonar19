@@ -1,73 +1,52 @@
-# Hey There, 👋 I'm Dev
+<div align="center">
 
-I enjoy building things and figuring out how systems work under the hood.
+# 𝚍𝚎𝚟 sonar.
 
-Most of the time you'll find me:
-* writing Flutter apps
-* solving DSA problems
-* building small APIs
-* or just exploring interesting ideas in tech
+*engineering ~ curiosity ~ growth ~ learnings ~ non-conventinal*
 
-I like development because it feels like engineering with infinite tools — you imagine something and then slowly make it real.
+<br>
 
----
+[![Portfolio](https://img.shields.io/badge/devsonar.space-1A1A1A?style=for-the-badge&logo=About.me&logoColor=white)](https://devsonar.space/)
+[![Saypiens](https://img.shields.io/badge/Saypiens_-1A1A1A?style=for-the-badge&logo=Vercel&logoColor=white)](https://saypiens.life/)
 
-## 🚀 About Me
-* 📱 Building Flutter apps
-* 🧠 Solving Data Structures & Algorithms on LeetCode
-* 🔌 Developing REST APIs with FastAPI
-* 📈 Focused on consistency and real-world projects
+</div>
 
+<br>
 
-## 🧠 Things that interest me
+### > abstract
 
-* Computers and how software actually works
-* Algorithms
-* Machine Learning
-* Space, rockets, and engineering
-* The kind of problems that make you sit and think for a while
+My focus lies at the intersection of core engineering and infinite curiosity. I am driven by the kind of problems that require deep thought and continuous growth. There'll be meaning to my work, always!
 
-Basically anything that mixes **logic, engineering, and curiosity**.
+*   architecture of cross platform and backend systems
+*   applied machine learning, neural networks & deep learning
+*   game development and interactive worlds
+*   the underlying art of space and aerospace engineering
 
----
+### > ventures
 
-## 🛠 Stuff I work with (Tech Stack)
+Engineering systems that scale and connect. Alongside exploring tech, I am actively architecting a social media platform, blending robust backend infrastructure with seamless cross-platform environments. 
+<br>
+I'm always building and creating meaningful stuff, whether it is for fun or work, there's always something to learn when you CREATE.
+<br>
+Alongside, I'm co-founder of India's GenZ community [Saypiens.](https://saypiens.life)
 
-Languages
-`Dart` `Python` `Java`
+### > lexicon
 
-Tools & Frameworks
-`Flutter` `FastAPI` `Git` `REST APIs`
+**languages**
+`dart` `python` `c#` `java` `c/c++` `sql` `kotlin`
 
-Concepts I enjoy
-`Problem Solving` `Algorithms` `Systems` `APIs` `Development`
+**frameworks & engines**
+`flutter` `bloc` `fastapi` `godot` `kmp` `django/flask` `flet` `graphql`
 
----
+**artificial intelligence**
+`pytorch` `tensorflow` `on-device llms` `opencv` `jules` `aistudio` 
 
-## 🧩 What I'm currently doing
+**craft**
+`pixel art` `scalable systems` `cross-platform` `image/video editing` 
 
-* Solving LeetCode to improve problem solving
-* Building a **LeetCode stats Flutter app**
-* Learning more about backend systems and APIs
-* Trying to understand things deeper instead of just using them
+<br>
 
----
-
-
-## 🚀 Random thoughts
-
-I like technology that feels like **real engineering**.
-
-Things like:
-
-* systems engineering 
-* rockets
-* ML models
-* complex topics
-
-The deeper the rabbit hole goes, the more interesting it gets.
-
----
-
-If you like building things, solving problems, or talking about tech — we'll probably get along.
-⭐ Also, feel free to explore my repositories!
+<div align="center">
+<i>if you appreciate building things, solving problems, or discussing beyond conventional thinking, feel free to reach out to me.</i>
+  <i>Explore the repos below for my work.</i>
+</div>
